@@ -63,7 +63,7 @@ public class Checker {
             System.out.println("Tester SHA-256: " + testerSHA256);
 
             boolean valid = verifyFile(file2, signature, keyPair.getPublic());
-            System.out.println("Signature valid for test file? " + valid);
+            System.out.println("Signature valid for test file ? " + valid);
 
         } catch (Exception e) {
             e.printStackTrace();
