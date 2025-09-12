@@ -1,4 +1,0 @@
-Hello, this is a test file.
-We are checking if our read_file function works correctly.
-Файл унших туршилтын өгөгдөл байна.
-1234567890
